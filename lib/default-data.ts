@@ -87,11 +87,11 @@ export const defaultSiteContent: SiteContentDoc = {
     body:
       "My recent work spans AI and LLM products (QLoRA fine-tuning, evaluation benchmarks, model serving, speech-to-text), fintech and payments (Monnify, Roqqu, Stellar, Circle Arc, Hedera) and open-source developer tooling, with attention to performance, accessibility and maintainable delivery.",
     highlights: [
+      "3rd place, Monnify API Developer Challenge, Lagos (2026)",
+      "4th place, Google Developer Hackathon, COOU (2026)",
       "Ilera-ATLAS: health LLM for NAIC 2026, correct-action accuracy 1.8% to 65.3%",
       "2nd place, Anambra Web3 Hackathon (Dec 2025)",
       "ChainMove live on mainnet: 100+ vehicle repayments",
-      "UNDP x Fudan University SDG Blockchain Accelerator (2025)",
-      "8+ hackathon wins across Nigeria",
       "100+ open-source projects contributed to",
     ],
   },
@@ -124,10 +124,10 @@ export const defaultSiteContent: SiteContentDoc = {
   presentation: {
     brandName: "Okoye Emmanuel",
     navigation: [
+      { id: "projects", label: "Projects" },
       { id: "about", label: "About" },
       { id: "skills", label: "Skills" },
       { id: "stellar", label: "Stellar OSS" },
-      { id: "projects", label: "Projects" },
       { id: "credibility", label: "GitHub" },
       { id: "experience", label: "Experience" },
       { id: "awards", label: "Awards" },
@@ -141,9 +141,9 @@ export const defaultSiteContent: SiteContentDoc = {
     },
     projects: {
       label: "Projects",
-      title: "Project work with polished visuals and production constraints.",
+      title: "Things I have built and shipped.",
       accent:
-        "Hover cards for micro-interaction polish. Scroll sequencing emphasizes each row naturally.",
+        "Production apps, AI models and on-chain products, newest first. Every card links to the live site and the source.",
     },
     credibility: {
       label: "Credibility",
@@ -190,7 +190,7 @@ export const defaultSiteContent: SiteContentDoc = {
       period: "05/2025 - Present",
       location: "Remote",
       highlights: [
-        "Built a decentralized freelance marketplace with trustless client-freelancer payments through smart-contract escrow.",
+        "Built FreelanceDAO (freelancedao.xyz), a marketplace to hire freelancers, AI agents or hybrid teams with smart-contract milestone escrow.",
         "Introduced a shared component library, pull-request reviews and Git workflows across a fully remote team.",
       ],
     },
@@ -261,6 +261,7 @@ export const defaultSiteContent: SiteContentDoc = {
       "FreelanceDAO",
     ],
     awards: [
+      "3rd Place - Monnify API Developer Challenge (2026)",
       "2nd Place - Anambra Web3 Hackathon (2025)",
       "Winner - Eth Enugu Pop City Hackathon",
       "Winner - Plogging Nigeria Climate Festival (2025)",
@@ -368,7 +369,7 @@ const recentProjectSeed = [
       "Business payments studio on the Roqqu API Service: crypto payment links, invoices, storefronts and encrypted webhooks.",
     heroImageUrl: "/projects/roqqu-studio.jpg",
     homepage: "https://roqqu-studio-web.vercel.app",
-    githubUrl: "",
+    githubUrl: "https://github.com/Obiajulu-gif/roqqu-studio",
     tags: ["Next.js", "Node.js", "Neon Postgres", "Roqqu API"],
   },
   {
@@ -473,11 +474,20 @@ const recentProjectSeed = [
   {
     name: "FreelanceDAO",
     description:
-      "Decentralized freelance marketplace with trustless client-freelancer payments through smart-contract escrow and DAO governance.",
+      "Workforce marketplace for the AI era: hire vetted freelancers, certified AI agents or hybrid teams, paid through protected on-chain milestone escrow.",
     heroImageUrl: "/projects/freelancedao.jpg",
-    homepage: "https://v0-freelance-dao-design.vercel.app",
+    homepage: "https://freelancedao.xyz",
     githubUrl: "https://github.com/Obiajulu-gif/Freelance-DAO",
     tags: ["Next.js", "TypeScript", "Solidity", "Web3"],
+  },
+  {
+    name: "Chuzol Global Services",
+    description:
+      "Agro-export company site connecting Nigeria's agricultural products to global markets, with product catalogue, quality standards and buyer enquiries.",
+    heroImageUrl: "/projects/chuzol.jpg",
+    homepage: "https://chuzol.org",
+    githubUrl: "https://github.com/Obiajulu-gif/Chuzol-Global-Services-Limited",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
   },
 ];
 
@@ -582,6 +592,8 @@ export const defaultProjects: ProjectDoc[] = legacyProjectSeed.map((project, ind
 }));
 
 const awardSeed: Array<Omit<AwardDoc, "order" | "updatedAt">> = [
+  { title: "Monnify API Developer Challenge", orgOrEvent: "Monnify, Lagos", year: 2026, placement: "Third Place" },
+  { title: "Google Developer Hackathon", orgOrEvent: "Google Developer Groups, COOU", year: 2026, placement: "Fourth Place" },
   { title: "Anambra Web3 Hackathon", orgOrEvent: "Anambra Web3 Community", year: 2025, placement: "Second Place (ChainMove)" },
   { title: "BlockchainUNN Hackathon 4.0", orgOrEvent: "BlockchainUNN", year: 2025, placement: "Winner" },
   { title: "Plogging Nigeria Climate Festival Hackathon", orgOrEvent: "Plogging Nigeria Climate Festival", year: 2025, placement: "Winner" },

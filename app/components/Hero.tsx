@@ -109,6 +109,7 @@ const CodeNameEffect = ({ name }: { name: string }) => {
       <span
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 text-4xl font-semibold tracking-tight text-primary/65 opacity-70 animate-glitch sm:text-5xl lg:text-6xl"
+        style={{ fontFamily: "var(--font-display), monospace" }}
       >
         {name}
       </span>

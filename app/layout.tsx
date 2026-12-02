@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-import { Fraunces, Manrope } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
 
 import "./globals.css";
 
@@ -7,46 +7,88 @@ import { RouteTransitionShell } from "@/components/site/route-transition-shell";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
 
-const manrope = Manrope({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-sans",
 });
 
-const fraunces = Fraunces({
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-display",
-  style: ["normal", "italic"],
 });
 
+const siteUrl = "https://okoye-emma-obi.vercel.app";
+const title = "Okoye Emmanuel Obiajulu | Full-Stack, AI & Blockchain Engineer";
+const description =
+  "Okoye Emmanuel Obiajulu is a Nigerian full-stack software engineer building production web apps, fine-tuned LLMs and blockchain payment products with TypeScript, Next.js, Node.js, Python, Stellar and Solidity. See 30+ shipped projects, hackathon wins and 100+ open-source contributions.";
+
 export const metadata: Metadata = {
-  title: "Okoye Emmanuel Obiajulu | Full-Stack & Blockchain Engineer",
-  description:
-    "Portfolio of Okoye Emmanuel Obiajulu featuring full-stack engineering work, Stellar/Soroban OSS contributions, and client-ready delivery experience.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: title,
+    template: "%s | Okoye Emmanuel Obiajulu",
+  },
+  description,
+  applicationName: "Okoye Emmanuel Obiajulu Portfolio",
+  authors: [{ name: "Okoye Emmanuel Obiajulu", url: siteUrl }],
+  creator: "Okoye Emmanuel Obiajulu",
   keywords: [
     "Okoye Emmanuel Obiajulu",
-    "Full-Stack Developer",
+    "Okoye Emmanuel",
+    "Emmanuel Okoye",
+    "Obiajulu-gif",
+    "Full-Stack Developer Nigeria",
+    "Software Engineer Lagos",
+    "Blockchain Developer Nigeria",
+    "AI Engineer",
+    "LLM fine-tuning",
+    "Next.js Developer",
+    "TypeScript",
+    "Node.js",
+    "Python",
     "Stellar",
     "Soroban",
-    "Next.js",
+    "Solidity",
+    "Web3 Developer",
+    "ChainMove",
+    "Ilera-ATLAS",
     "Portfolio",
   ],
-  metadataBase: new URL("https://okoye-emma-obi.vercel.app"),
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: "Okoye Emmanuel Obiajulu | Full-Stack & Blockchain Engineer",
-    description:
-      "Production-grade web and blockchain engineering with strong UX and maintainable architecture.",
-    url: "https://okoye-emma-obi.vercel.app",
-    siteName: "Okoye Emmanuel Obiajulu Portfolio",
-    images: [{ url: "/images/emmanuel.png", width: 1200, height: 630 }],
-    type: "website",
+    title,
+    description,
+    url: siteUrl,
+    siteName: "Okoye Emmanuel Obiajulu",
+    locale: "en_US",
+    type: "profile",
+    firstName: "Emmanuel",
+    lastName: "Okoye",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Okoye Emmanuel Obiajulu | Full-Stack & Blockchain Engineer",
-    description:
-      "Production-grade web and blockchain engineering with strong UX and maintainable architecture.",
-    images: ["/images/emmanuel.png"],
+    title,
+    description,
+    creator: "@okoye_emma_obi",
   },
+  category: "technology",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#050912",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
@@ -56,7 +98,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${manrope.variable} ${fraunces.variable} min-h-screen bg-background text-foreground antialiased`}>
+      <body className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} min-h-screen bg-background text-foreground antialiased`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <RouteTransitionShell>{children}</RouteTransitionShell>
           <Toaster richColors position="top-right" />

@@ -217,7 +217,11 @@ function SectionHeading({
 }) {
   return (
     <div className="mb-12 flex flex-col gap-4">
-      <p className="chip w-fit border-primary/30 bg-primary/10 text-primary">{subtitle}</p>
+      <p className="chip w-fit border-primary/30 bg-primary/10 text-primary">
+        <span className="mr-1.5 text-secondary">~/</span>
+        {subtitle.toLowerCase().replace(/\s+/g, "-")}
+        <span className="ml-1 animate-pulse">_</span>
+      </p>
       <h2 className="max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
         {title}
       </h2>
@@ -556,7 +560,7 @@ export function PortfolioClient({
     <div className="relative overflow-x-clip pb-20">
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_12%_8%,rgba(72,154,221,0.18),transparent_34%),radial-gradient(circle_at_88%_14%,rgba(252,175,101,0.18),transparent_28%),radial-gradient(circle_at_55%_45%,rgba(50,83,122,0.14),transparent_38%)]" />
 
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-[rgba(18,24,36,0.82)] shadow-[0_12px_26px_rgba(0,0,0,0.28)] backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[rgba(5,9,18,0.82)] shadow-[0_12px_26px_rgba(0,0,0,0.28)] backdrop-blur-xl">
         <div className="section-shell flex h-[74px] items-center justify-between">
           <Link href="#hero" className="font-display text-lg font-semibold tracking-tight text-white sm:text-xl">
             {data.content.presentation.brandName}
@@ -601,6 +605,22 @@ export function PortfolioClient({
       </header>
 
       <main>
+        <section id="projects" className="section-shell pb-12 pt-14 lg:pb-16 lg:pt-20">
+          <Reveal>
+            <SectionHeading
+              title={data.content.presentation.projects.title}
+              subtitle={data.content.presentation.projects.label}
+              accent={data.content.presentation.projects.accent}
+            />
+          </Reveal>
+
+          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            {featuredProjects.map((project) => (
+              <ProjectCard key={project._id || project.name} project={project} reduceMotion={reduceMotion} />
+            ))}
+          </div>
+        </section>
+
         <Hero content={data.content} />
 
         <section id="about" className="section-shell py-12 lg:py-16">
@@ -710,22 +730,6 @@ export function PortfolioClient({
               </div>
             </div>
           </Reveal>
-        </section>
-
-        <section id="projects" className="section-shell py-12 lg:py-16">
-          <Reveal>
-            <SectionHeading
-              title={data.content.presentation.projects.title}
-              subtitle={data.content.presentation.projects.label}
-              accent={data.content.presentation.projects.accent}
-            />
-          </Reveal>
-
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {featuredProjects.map((project) => (
-              <ProjectCard key={project._id || project.name} project={project} reduceMotion={reduceMotion} />
-            ))}
-          </div>
         </section>
 
         <section id="credibility" className="section-shell py-12 lg:py-16">

@@ -605,7 +605,9 @@ export function PortfolioClient({
       </header>
 
       <main>
-        <section id="projects" className="section-shell pb-12 pt-14 lg:pb-16 lg:pt-20">
+        <Hero content={data.content} />
+
+        <section id="projects" className="section-shell py-12 lg:py-16">
           <Reveal>
             <SectionHeading
               title={data.content.presentation.projects.title}
@@ -621,7 +623,6 @@ export function PortfolioClient({
           </div>
         </section>
 
-        <Hero content={data.content} />
 
         <section id="about" className="section-shell py-12 lg:py-16">
           <Reveal>

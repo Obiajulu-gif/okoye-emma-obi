@@ -90,7 +90,7 @@ export const defaultSiteContent: SiteContentDoc = {
       "3rd place, Monnify API Developer Challenge, Lagos (2026)",
       "4th place, Google Developer Hackathon, COOU (2026)",
       "Ilera-ATLAS: health LLM for NAIC 2026, correct-action accuracy 1.8% to 65.3%",
-      "2nd place, Anambra Web3 Hackathon (Dec 2025)",
+      "PromptHash: 2nd place, Anambra Web3 Hackathon (2025)",
       "ChainMove live on mainnet: 100+ vehicle repayments",
       "100+ open-source projects contributed to",
     ],
@@ -181,7 +181,6 @@ export const defaultSiteContent: SiteContentDoc = {
       highlights: [
         "Lead product and frontend engineering for a blockchain vehicle-financing platform (React/Next.js, wallet and smart-contract integration).",
         "Took the platform to mainnet in 2026, with 100+ driver repayments tracked on-chain.",
-        "2nd place, Anambra Web3 Hackathon (Dec 2025).",
       ],
     },
     {
@@ -262,7 +261,7 @@ export const defaultSiteContent: SiteContentDoc = {
     ],
     awards: [
       "3rd Place - Monnify API Developer Challenge (2026)",
-      "2nd Place - Anambra Web3 Hackathon (2025)",
+      "2nd Place - Anambra Web3 Hackathon (2025, PromptHash)",
       "Winner - Eth Enugu Pop City Hackathon",
       "Winner - Plogging Nigeria Climate Festival (2025)",
       "Best Programmer of the Year (2024)",
@@ -348,7 +347,7 @@ const recentProjectSeed = [
   {
     name: "PromptHash",
     description:
-      "AI prompt marketplace on Stellar. Creators sell encrypted prompt licences (AES-GCM) with multi-buyer access and on-chain unlocks.",
+      "AI prompt marketplace on Stellar. Creators sell encrypted prompt licences (AES-GCM) with multi-buyer access and on-chain unlocks. 2nd place, Anambra Web3 Hackathon 2025.",
     heroImageUrl: "/projects/prompthash.jpg",
     homepage: "https://prompt-hash-stellar.vercel.app",
     githubUrl: "https://github.com/Obiajulu-gif/Prompt-Hash-Stellar",
@@ -594,7 +593,7 @@ export const defaultProjects: ProjectDoc[] = legacyProjectSeed.map((project, ind
 const awardSeed: Array<Omit<AwardDoc, "order" | "updatedAt">> = [
   { title: "Monnify API Developer Challenge", orgOrEvent: "Monnify, Lagos", year: 2026, placement: "Third Place" },
   { title: "Google Developer Hackathon", orgOrEvent: "Google Developer Groups, COOU", year: 2026, placement: "Fourth Place" },
-  { title: "Anambra Web3 Hackathon", orgOrEvent: "Anambra Web3 Community", year: 2025, placement: "Second Place (ChainMove)" },
+  { title: "Anambra Web3 Hackathon", orgOrEvent: "Anambra Web3 Community", year: 2025, placement: "Second Place (PromptHash)" },
   { title: "BlockchainUNN Hackathon 4.0", orgOrEvent: "BlockchainUNN", year: 2025, placement: "Winner" },
   { title: "Plogging Nigeria Climate Festival Hackathon", orgOrEvent: "Plogging Nigeria Climate Festival", year: 2025, placement: "Winner" },
   { title: "Plogging Nigeria Competition", orgOrEvent: "Plogging Nigeria", year: 2025, placement: "Winner" },

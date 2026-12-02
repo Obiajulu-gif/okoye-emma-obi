@@ -66,13 +66,13 @@ export const defaultSiteContent: SiteContentDoc = {
     eyebrow: "Full-stack and blockchain engineer",
     name: "Okoye Emmanuel Obiajulu",
     roles: [
-      "Software Developer",
-      "MERN Developer",
+      "Software Engineer",
+      "Full-Stack Developer",
+      "AI / LLM Engineer",
       "Blockchain Developer",
-      "DevOps Engineer",
     ],
     description:
-      "Crafting exceptional digital experiences with modern web technologies. Specialized in building scalable full-stack applications.",
+      "Full-stack engineer shipping production web apps, fine-tuned LLMs and on-chain payment products. 8+ hackathon wins and 100+ open-source projects contributed to.",
     primaryCtaLabel: "Hire Me",
     primaryCtaUrl: "https://wa.me/2349069406647",
     secondaryCtaLabel: "Resume",
@@ -83,9 +83,17 @@ export const defaultSiteContent: SiteContentDoc = {
     label: "About",
     title: "Engineering products with a studio-level blend of performance, UX, and delivery discipline.",
     summary:
-      "Software developer focused on resilient full-stack systems, developer tooling, and Stellar ecosystem products.",
+      "Full-stack software engineer with 3+ years shipping production apps in TypeScript, React/Next.js, Node.js and Python. Software Developer at Domain Plus International and Co-Founder & Lead Engineer at ChainMove, now live on mainnet.",
     body:
-      "I work across Next.js, TypeScript, Node.js, Python, MongoDB, and smart-contract-oriented workflows. My recent work spans fintech, on-chain products, and developer tooling, with attention to performance, accessibility, and maintainable delivery.",
+      "My recent work spans AI and LLM products (QLoRA fine-tuning, evaluation benchmarks, model serving, speech-to-text), fintech and payments (Monnify, Roqqu, Stellar, Circle Arc, Hedera) and open-source developer tooling, with attention to performance, accessibility and maintainable delivery.",
+    highlights: [
+      "Ilera-ATLAS: health LLM for NAIC 2026, correct-action accuracy 1.8% to 65.3%",
+      "2nd place, Anambra Web3 Hackathon (Dec 2025)",
+      "ChainMove live on mainnet: 100+ vehicle repayments",
+      "UNDP x Fudan University SDG Blockchain Accelerator (2025)",
+      "8+ hackathon wins across Nigeria",
+      "100+ open-source projects contributed to",
+    ],
   },
   socials: {
     github: "https://github.com/Obiajulu-gif",
@@ -109,7 +117,7 @@ export const defaultSiteContent: SiteContentDoc = {
     intro:
       "I actively contribute to Stellar blockchain projects and Soroban tooling.",
     contribution:
-      "Contributed to 60+ Stellar ecosystem projects spanning contracts, SDKs, APIs, and developer experience utilities.",
+      "Contributed to 60+ Stellar ecosystem projects (100+ open-source projects overall) spanning contracts, SDKs, APIs, and developer experience utilities.",
     accent: "60+ ecosystem contributions across contracts, APIs, SDKs, and developer tooling.",
     projectNames: stellarContributionProjectNames,
   },
@@ -156,36 +164,54 @@ export const defaultSiteContent: SiteContentDoc = {
   },
   experience: [
     {
-      company: "Chuzol Global Service",
-      role: "Software Engineer",
-      period: "2025 - Present",
+      company: "Domain Plus International Limited",
+      role: "Software Developer",
+      period: "05/2026 - Present",
+      location: "Lagos",
+      highlights: [
+        "Build client-facing web interfaces by turning UI/UX designs into reusable React.js components styled with Tailwind CSS.",
+        "Improve page load performance with code-splitting, lazy loading and image optimization.",
+      ],
+    },
+    {
+      company: "ChainMove Company Limited",
+      role: "Co-Founder & Lead Engineer",
+      period: "09/2024 - Present",
+      location: "Anambra",
+      highlights: [
+        "Lead product and frontend engineering for a blockchain vehicle-financing platform (React/Next.js, wallet and smart-contract integration).",
+        "Took the platform to mainnet in 2026, with 100+ driver repayments tracked on-chain.",
+        "2nd place, Anambra Web3 Hackathon (Dec 2025).",
+      ],
+    },
+    {
+      company: "FreelanceDAO",
+      role: "Software Developer",
+      period: "05/2025 - Present",
       location: "Remote",
       highlights: [
-        "Built and maintained production APIs and full-stack dashboards for internal operations and customer workflows.",
-        "Improved delivery consistency by introducing stronger code review and deployment checks.",
-        "Collaborated across product and engineering to ship features with measurable user impact.",
+        "Built a decentralized freelance marketplace with trustless client-freelancer payments through smart-contract escrow.",
+        "Introduced a shared component library, pull-request reviews and Git workflows across a fully remote team.",
+      ],
+    },
+    {
+      company: "Chuzol Global Service",
+      role: "Software Developer",
+      period: "06/2025 - Present",
+      location: "Hybrid",
+      highlights: [
+        "Built Python/Flask automation tools and web scrapers backed by MySQL that replaced manual data entry and reporting.",
+        "Secured internal apps with JWT authentication, role-based authorization and input validation.",
       ],
     },
     {
       company: "Netwiver Technologies",
-      role: "Frontend Developer",
-      period: "2024 - Present",
+      role: "Software Developer",
+      period: "2024 - 08/2025",
       location: "Remote",
       highlights: [
-        "Developed custom web applications with React and Next.js.",
-        "Implemented secure backend integrations and REST APIs.",
-        "Delivered responsive and scalable UI systems with Tailwind CSS.",
-      ],
-    },
-    {
-      company: "ChainMove",
-      role: "MERN Stack Developer",
-      period: "2024 - Present",
-      location: "Remote",
-      highlights: [
-        "Contributed to an Uber-like transportation platform powered by blockchain workflows.",
-        "Designed and maintained RESTful APIs and authentication flows.",
-        "Implemented real-time features for dispatch and rider tracking.",
+        "Delivered client web applications end-to-end with React.js frontends and Node.js/Express REST APIs on MongoDB and PostgreSQL.",
+        "Containerized services with Docker and set up CI/CD pipelines for automated builds and tests.",
       ],
     },
     {
@@ -204,42 +230,49 @@ export const defaultSiteContent: SiteContentDoc = {
       school: "University of Nigeria, Nsukka",
       degree: "B.Sc. Pure and Industrial Chemistry",
       period: "2019 - 2024",
-      details: "Faculty Best Programmer of the Year (2024)",
+      details: "Second Class Upper (CGPA 4.28/5.00). Faculty Best Programmer of the Year (2024)",
+    },
+    {
+      school: "UNDP x Fudan University",
+      degree: "SDG Blockchain Accelerator",
+      period: "2025",
+      details: "Team RePlas: blockchain transparency for climate finance in Lao PDR",
     },
     {
       school: "ALX Africa",
       degree: "Software Engineering Program",
       period: "2023 - 2024",
-      details: "Hands-on full-stack engineering training",
+      details: "12-month programme, back-end specialization",
     },
     {
       school: "Harvard University",
       degree: "Aspire Leadership Program",
-      period: "2024",
+      period: "2023",
       details: "Leadership and impact-focused coursework",
     },
   ],
   resumeHighlights: {
     selectedProjects: [
-      "Vault Quest",
-      "Prompt Hub",
-      "Freelance DAO",
+      "Ilera-ATLAS",
+      "Confirmly",
       "ChainMove",
-      "Swift",
-      "Suibuy",
+      "PromptHash",
+      "Lodgiva",
+      "FreelanceDAO",
     ],
     awards: [
+      "2nd Place - Anambra Web3 Hackathon (2025)",
+      "Winner - Eth Enugu Pop City Hackathon",
+      "Winner - Plogging Nigeria Climate Festival (2025)",
       "Best Programmer of the Year (2024)",
-      "Winner - Plogging Nigeria Competition",
-      "Winner of BlockchainUNN hackathon 4.0 (2025)",
     ],
     coreSkills: [
       "TypeScript",
       "Next.js",
       "Node.js",
-      "MongoDB",
+      "Python",
+      "LLM fine-tuning",
       "Soroban",
-      "Rust",
     ],
     resumeUrl: "/resume.pdf",
   },
@@ -274,7 +307,189 @@ export const defaultSkills: SkillDoc[] = defaultSkillsInput.map((item) => ({
   updatedAt: nowIso(),
 }));
 
-const legacyProjectSeed = [
+const recentProjectSeed = [
+  {
+    name: "Ilera-ATLAS",
+    description:
+      "Health LLM for Nigerian community health workers (NAIC 2026): QLoRA fine-tune of N-ATLaS in English, Hausa and Yoruba. Correct actions 1.8% to 65.3%, missed referrals 98.2% to 18.5%.",
+    heroImageUrl: "/projects/ilera-atlas.jpg",
+    homepage: "https://huggingface.co/Emmanuel-okoye/ilera-atlas",
+    githubUrl: "https://github.com/OkeyAmy/Ilera",
+    tags: ["Python", "QLoRA", "Llama-3", "vLLM", "Hugging Face", "Gradio"],
+  },
+  {
+    name: "Confirmly",
+    description:
+      "WhatsApp-first AI order-to-payment assistant for Nigerian merchants: chat, order, pay and confirm in one thread, powered by Monnify and NVIDIA NIM.",
+    heroImageUrl: "/projects/confirmly.jpg",
+    homepage: "https://confirmly-alpha.vercel.app/",
+    githubUrl: "https://github.com/Obiajulu-gif/confirmly",
+    tags: ["Next.js", "TypeScript", "Monnify", "NVIDIA NIM", "WhatsApp API"],
+  },
+  {
+    name: "Lodgiva",
+    description:
+      "Hotel management software for Nigerian hotels: reservations, front desk, housekeeping, POS and payments in one system, with NGN/VAT localisation and financial controls.",
+    heroImageUrl: "/projects/lodgiva.jpg",
+    homepage: "https://lodgiva.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/lodgiva",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
+  },
+  {
+    name: "Show Me Love",
+    description:
+      "Creator support platform for Nigeria. One link for fans to tip creators in naira or USDT, built on the Roqqu API Service.",
+    heroImageUrl: "/projects/show-me-love.jpg",
+    homepage: "https://show-me-love.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/show-me-love",
+    tags: ["Next.js", "TypeScript", "Roqqu API", "Stellar"],
+  },
+  {
+    name: "PromptHash",
+    description:
+      "AI prompt marketplace on Stellar. Creators sell encrypted prompt licences (AES-GCM) with multi-buyer access and on-chain unlocks.",
+    heroImageUrl: "/projects/prompthash.jpg",
+    homepage: "https://prompt-hash-stellar.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/Prompt-Hash-Stellar",
+    tags: ["Next.js", "Soroban", "Stellar SDK", "TypeScript"],
+  },
+  {
+    name: "SolarSizer AI",
+    description:
+      "Sizes the right solar system for a Nigerian home and shows the month it beats your generator. Built for the Global Energy Hackathon 2026.",
+    heroImageUrl: "/projects/solarsizer.jpg",
+    homepage: "https://solarsizer-ai.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/solarsizer-ai",
+    tags: ["Next.js", "TypeScript", "AI", "Tailwind CSS"],
+  },
+  {
+    name: "Roqqu Studio",
+    description:
+      "Business payments studio on the Roqqu API Service: crypto payment links, invoices, storefronts and encrypted webhooks.",
+    heroImageUrl: "/projects/roqqu-studio.jpg",
+    homepage: "https://roqqu-studio-web.vercel.app",
+    githubUrl: "",
+    tags: ["Next.js", "Node.js", "Neon Postgres", "Roqqu API"],
+  },
+  {
+    name: "EduVault",
+    description:
+      "Web3-powered, student-owned digital storage and marketplace. Students upload notes and past papers, mint them and earn when others download.",
+    heroImageUrl: "/projects/eduvault.jpg",
+    homepage: "https://eduvault-alpha.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/eduvault-archive",
+    tags: ["Next.js", "TypeScript", "IPFS", "Web3"],
+  },
+  {
+    name: "MemoPay",
+    description:
+      "Invoice links paid in USDC/EURC on Circle Arc. Every payment carries its invoice ID on-chain, so the invoice marks itself paid.",
+    heroImageUrl: "/projects/memopay.jpg",
+    homepage: "https://memopay.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/memopay",
+    tags: ["Next.js", "Circle Arc", "USDC", "Viem"],
+  },
+  {
+    name: "HBAR USD Checkout",
+    description:
+      "USD-priced checkout settled in HBAR via the Chainlink HBAR/USD feed, with tamper-proof receipts on the Hedera Consensus Service.",
+    heroImageUrl: "/projects/hbar-checkout.jpg",
+    homepage: "https://hbar-usd-checkout.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/hbar-usd-checkout",
+    tags: ["Solidity", "Hedera", "Chainlink", "Next.js"],
+  },
+  {
+    name: "AfriPuente",
+    description:
+      "Nigeria-to-Bolivia payments on Stellar mainnet via Pollar. Local money in, local money out, with transparent FX and payout tracking.",
+    heroImageUrl: "/projects/afripuente.jpg",
+    homepage: "https://afripuente.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/afripuente",
+    tags: ["Next.js", "Stellar SDK", "Pollar", "TypeScript"],
+  },
+  {
+    name: "nimSeal",
+    description:
+      "Confidential invoices and protected USDT escrow payments inside Nimiq Pay, built for the Nimiq Mini Apps Competition.",
+    heroImageUrl: "/projects/nimseal.jpg",
+    homepage: "https://nimseal.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/nimseal",
+    tags: ["Next.js", "Solidity", "Nimiq", "Polygon"],
+  },
+  {
+    name: "FiberX",
+    description:
+      "Fiber Wallet Connect SDK for Nervos CKB: drop-in wallet connection, invoices and payment-readiness checks for Fiber Network apps.",
+    heroImageUrl: "/projects/fiberx.jpg",
+    homepage: "https://fiber-x-demo.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/FiberX",
+    tags: ["TypeScript", "React", "Nervos CKB", "Fiber"],
+  },
+  {
+    name: "ShadowSwap",
+    description:
+      "Confidential batched swaps on public Uniswap, powered by iExec Nox confidential computing. iExec WTF Hackathon entry.",
+    heroImageUrl: "/projects/shadowswap.jpg",
+    homepage: "https://shadowswap-henna.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/shadowswap",
+    tags: ["Solidity", "Uniswap", "iExec", "Next.js"],
+  },
+  {
+    name: "CRYO",
+    description:
+      "Time-locked savings pods on Monad. Freeze MON until a date; an early thaw burns 10% and stores your excuse on-chain.",
+    heroImageUrl: "/projects/cryo.jpg",
+    homepage: "https://cryo-sigma.vercel.app/",
+    githubUrl: "https://github.com/Obiajulu-gif/cryo",
+    tags: ["Solidity", "Monad", "Next.js", "Wagmi"],
+  },
+  {
+    name: "AI Job Match Agent",
+    description:
+      "Apify Actor that finds jobs and internships African graduates can actually apply for, with honest location eligibility and skill matching.",
+    heroImageUrl: "/projects/ai-job-match.jpg",
+    homepage: "https://ai-job-match-agent.vercel.app",
+    githubUrl: "https://github.com/BlessingEmejulu/ai-job-match-agent",
+    tags: ["Apify", "TypeScript", "LLM", "Next.js"],
+  },
+  {
+    name: "VaultQuest",
+    description:
+      "No-loss prize savings protocol. Users deposit into a prize vault and, instead of earning interest, win prizes through regular draws.",
+    heroImageUrl: "/projects/vaultquest.jpg",
+    homepage: "https://vaultquest.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/vaultquest-archive",
+    tags: ["Next.js", "Solidity", "Web3", "Tailwind CSS"],
+  },
+  {
+    name: "RePlas",
+    description:
+      "Turns plastic waste into digital rewards. Collectors log recovered plastic and get paid on-chain. UNDP SDG Blockchain Accelerator team project.",
+    heroImageUrl: "/projects/replas.jpg",
+    homepage: "https://re-plas.vercel.app/",
+    githubUrl: "https://github.com/Obiajulu-gif/RePlas",
+    tags: ["Next.js", "Blockchain", "MongoDB", "Tailwind CSS"],
+  },
+  {
+    name: "FreelanceDAO",
+    description:
+      "Decentralized freelance marketplace with trustless client-freelancer payments through smart-contract escrow and DAO governance.",
+    heroImageUrl: "/projects/freelancedao.jpg",
+    homepage: "https://v0-freelance-dao-design.vercel.app",
+    githubUrl: "https://github.com/Obiajulu-gif/Freelance-DAO",
+    tags: ["Next.js", "TypeScript", "Solidity", "Web3"],
+  },
+];
+
+const legacyProjectSeed: Array<{
+  name: string;
+  description: string;
+  heroImageUrl: string;
+  homepage: string;
+  githubUrl: string;
+  tags?: string[];
+}> = [
+  ...recentProjectSeed,
   {
     name: "Reapvest",
     description:
@@ -286,10 +501,11 @@ const legacyProjectSeed = [
   {
     name: "ChainMove",
     description:
-      "A decentralized, blockchain-powered transportation platform that enhances transparency, efficiency, and security in mobility services.",
-    heroImageUrl: "/projects/chainmove.png",
-    homepage: "https://chain-move.vercel.app/",
+      "Blockchain vehicle financing in South East Nigeria. Investors fund insured mobility assets and drivers pay toward ownership, tracked in real time. Live on mainnet.",
+    heroImageUrl: "/projects/chainmove.jpg",
+    homepage: "https://chainmove.xyz",
     githubUrl: "https://github.com/Obiajulu-gif/chain_move/",
+    tags: ["Next.js", "Node.js", "MongoDB", "Smart Contracts"],
   },
   {
     name: "Suibuy",
@@ -358,92 +574,30 @@ export const defaultProjects: ProjectDoc[] = legacyProjectSeed.map((project, ind
   ...project,
   order: index + 1,
   featured: true,
-  tags: [],
+  tags: project.tags ?? [],
   languages: [],
   needsRepo: false,
   needsImage: false,
   updatedAt: nowIso(),
 }));
 
-export const defaultAwards: AwardDoc[] = [
-  {
-    title: "Best Programmer of the Year",
-    orgOrEvent: "Faculty of Physical Science, University of Nigeria, Nsukka",
-    year: 2024,
-    placement: "Winner",
-    order: 1,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "BlockchainUNN Hackathon 3.0",
-    orgOrEvent: "BlockchainUNN",
-    year: 2024,
-    placement: "Second Place",
-    order: 2,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "SUI on Campus Hackathon",
-    orgOrEvent: "SUI on Campus",
-    year: 2024,
-    placement: "Second Place",
-    order: 3,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Nextbridge Africa Hackathon",
-    orgOrEvent: "Nextbridge Africa",
-    year: 2024,
-    placement: "Second Place",
-    order: 4,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Rabble Ideathon",
-    orgOrEvent: "Rabble",
-    year: 2024,
-    placement: "Winner",
-    order: 5,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Plogging Nigeria Climate Festival Hackathon",
-    orgOrEvent: "Plogging Nigeria Climate Festival",
-    year: 2025,
-    placement: "Winner",
-    order: 6,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Enugu Pop City Hackathon",
-    orgOrEvent: "Enugu Pop City",
-    year: 2025,
-    placement: "Winner",
-    order: 7,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Anambra Web3 Hackathon",
-    orgOrEvent: "Anambra Web3",
-    year: 2025,
-    placement: "Second Place",
-    order: 8,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "BlockchainUNN Hackathon 4.0",
-    orgOrEvent: "BlockchainUNN",
-    year: 2025,
-    placement: "Winner",
-    order: 9,
-    updatedAt: nowIso(),
-  },
-  {
-    title: "Plogging Nigeria Competition",
-    orgOrEvent: "Plogging Nigeria",
-    year: 2025,
-    placement: "Winner",
-    order: 10,
-    updatedAt: nowIso(),
-  },
+const awardSeed: Array<Omit<AwardDoc, "order" | "updatedAt">> = [
+  { title: "Anambra Web3 Hackathon", orgOrEvent: "Anambra Web3 Community", year: 2025, placement: "Second Place (ChainMove)" },
+  { title: "BlockchainUNN Hackathon 4.0", orgOrEvent: "BlockchainUNN", year: 2025, placement: "Winner" },
+  { title: "Plogging Nigeria Climate Festival Hackathon", orgOrEvent: "Plogging Nigeria Climate Festival", year: 2025, placement: "Winner" },
+  { title: "Plogging Nigeria Competition", orgOrEvent: "Plogging Nigeria", year: 2025, placement: "Winner" },
+  { title: "Eth Enugu Pop City Hackathon", orgOrEvent: "Eth Enugu", year: 2025, placement: "Winner" },
+  { title: "SDG Blockchain Accelerator", orgOrEvent: "UNDP x Fudan University", year: 2025, placement: "Selected participant (Team RePlas)" },
+  { title: "Best Programmer of the Year", orgOrEvent: "Faculty of Physical Science, University of Nigeria, Nsukka", year: 2024, placement: "Winner" },
+  { title: "Secret Network Bounty", orgOrEvent: "Cosmos Hub Africa", year: 2024, placement: "Winner" },
+  { title: "Rabble Fintech Ideathon", orgOrEvent: "Rabble", year: 2024, placement: "Winner" },
+  { title: "BlockchainUNN Hackathon 3.0", orgOrEvent: "BlockchainUNN", year: 2024, placement: "Second Place" },
+  { title: "SUI on Campus Hackathon", orgOrEvent: "SUI on Campus", year: 2024, placement: "Second Place" },
+  { title: "Nextbridge Africa Hackathon", orgOrEvent: "Nextbridge Africa", year: 2024, placement: "Second Place" },
 ];
+
+export const defaultAwards: AwardDoc[] = awardSeed.map((award, index) => ({
+  ...award,
+  order: index + 1,
+  updatedAt: nowIso(),
+}));

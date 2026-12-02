@@ -613,6 +613,25 @@ export function PortfolioClient({
               <p className="text-base leading-relaxed text-slate-300">{data.content.about.summary}</p>
               <p className="text-base leading-relaxed text-slate-300">{data.content.about.body}</p>
             </div>
+            {data.content.about.highlights?.length ? (
+              <div className="mt-5">
+                <p className="mb-3 flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-slate-500">
+                  <Award className="h-3.5 w-3.5" />
+                  Recent achievements
+                </p>
+                <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  {data.content.about.highlights.map((item) => (
+                    <li
+                      key={item}
+                      className="surface-card flex items-start gap-3 border-white/10 bg-white/5 p-4 text-sm leading-relaxed text-slate-200"
+                    >
+                      <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
           </Reveal>
         </section>
 

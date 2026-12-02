@@ -24,6 +24,7 @@ export interface AboutContent {
   title: string;
   summary: string;
   body: string;
+  highlights?: string[];
 }
 
 export interface ContactContent {
